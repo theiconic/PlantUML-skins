@@ -1,4 +1,4 @@
-# Mindmap Diagram skin
+# Activity Diagram skin
 
 This skin enhances the visuals for PlantUML activity diagrams.
 

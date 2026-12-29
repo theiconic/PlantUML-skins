@@ -2,7 +2,7 @@
 
 This skin is an extension of [RicardoNiepel/C4-PlantUML](https://github.com/RicardoNiepel/C4-PlantUML),
 which is part of the standard library. We are sourcing the standard library
-version and applying our own styling enhancements and additonal
+version and applying our own styling enhancements and additional
 syntax on top.
 
 ## Usage
@@ -35,6 +35,6 @@ for syntax documentation and more examples.
 This, of course, doesn't include the syntax extension provided by this skin.
 
 ## AWS Containers
-The [AWS container definitions](C4_AWS.iuml) in currently deemed experimental
+The [AWS container definitions](C4_AWS.iuml) are currently deemed experimental
 and may be removed in the future. Please **do not use them**, yet - or your models
 may break in the future.
