@@ -1,4 +1,4 @@
-# Sequence Diagram skin
+# Gantt Chart skin
 
 This skin defines colors and defaults for Gantt charts.
 

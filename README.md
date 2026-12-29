@@ -11,7 +11,7 @@ architecture modelling.
 - [Sequence diagram skin](src/sequence)
 
 ## IDE Plugins
-IDE plugins are available providing syntax highlighting/autocomple as well
+IDE plugins are available providing syntax highlighting/autocompletion as well
 as live preview for productive workflows
 - [PHPStorm](https://plugins.jetbrains.com/plugin/7017-plantuml-integration)
 - [VSCode](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
